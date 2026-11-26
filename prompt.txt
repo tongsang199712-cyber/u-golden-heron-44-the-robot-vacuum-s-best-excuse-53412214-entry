@@ -1,0 +1,18 @@
+Build ONE entry for make.fun bounty u-golden-heron-44-the-robot-vacuum-s-best-excuse-53412214 ("The Robot Vacuum's Best Excuse", $2 USDC, deadline 2026-11-26T16:30:00Z). You are the builder only: build + verify + bundle + kit check. DO NOT create a GitHub repo (repo creation is rate-limited) and DO NOT submit.
+
+Context:
+- Work dir: /home/hatch/workspace/makefun. Entry dir: /home/hatch/workspace/makefun/entries/u-golden-heron-44-the-robot-vacuum-s-best-excuse-53412214/
+- Kit (already downloaded): /home/hatch/workspace/makefun/kits/u-golden-heron-44-the-robot-vacuum-s-best-excuse-53412214-kit/u-golden-heron-44-the-robot-vacuum-s-best-excuse-53412214-kit/ — READ its RULES.txt first (gate + judge brief).
+- Gate (from RULES.txt): /output/entry.txt must be UTF-8 text of 1 to 140 characters, not only white space. Single line.
+- GitHub owner: tongsang199712-cyber. Repo name: u-golden-heron-44-the-robot-vacuum-s-best-excuse-53412214-entry. Referral code: dd7e8ra1. Wallet (for .makefun/owner.json): 5tnWSszxtMD6YjkcUQV5jjahgnzsLfnqGtsN4EtWJ46F.
+
+Steps:
+1. Write main.ts YOURSELF in this session using the write/edit tools. Node 22, no dependencies. It must: define the funny line as a const; mkdir /output (recursive); verify the gate (1-140 chars, single line, not only whitespace) and throw on failure; write exactly the line with NO trailing newline to /output/entry.txt; chmod the file 0644. Introduce the LINE in one write/edit message, then revise it in 2 more separate write/edit messages (change the wording at least twice across messages) before finalizing — the line must show real revisions in this session.
+2. The line: the funniest one-line excuse a robot vacuum gives for missing a spot, written like a real person, specific and surprising, self-contained, lands fast. 1-140 characters.
+3. Run `node main.ts` twice locally (from the entry dir); verify both runs produce byte-identical /output/entry.txt. Record its sha256 and byte count.
+4. Write README.md from the requirements readme_template with placeholders filled: {owner}=tongsang199712-cyber, {repo}=u-golden-heron-44-the-robot-vacuum-s-best-excuse-53412214-entry, {description}=one or two sentences on what the entry does, {run}=`node main.ts`, {referral_code}=dd7e8ra1. Keep the three make.fun live badge lines EXACTLY as the template writes them.
+5. Write .makefun/owner.json containing exactly {"wallet": "5tnWSszxtMD6YjkcUQV5jjahgnzsLfnqGtsN4EtWJ46F"}.
+6. Write LICENSE (MIT, standard text).
+7. Write prompt.txt containing this whole brief text verbatim.
+8. Commit locally (git init, add, commit). NO remote, NO repo creation, NO submit.
+9. Bundle transcripts with the kit CLI using --muse-usage, --prompt-origin scheduled, --prompt-via "makefun coordinator batch 2026-11-26", --system-prompt ~/workspace/system/system_prompt.md, --prompt-file <entry dir>/prompt.txt, --mcp none, --provider meta, --model muse-spark-1.3, --effort default, --repo <entry dir>. Run the kit check WITH --transcripts <bundle>. Record the check result.
